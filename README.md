@@ -6,7 +6,7 @@ It performs simple employee data operations through REST API methods and hosts a
 ---
 
 
-## 🔢 **Architecture Flow**
+## **Architecture Flow**
 
 ### **1️⃣ DynamoDB**
 - Table Name: **employeeData**
