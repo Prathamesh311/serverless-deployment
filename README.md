@@ -11,28 +11,41 @@ It performs simple employee data operations through REST API methods and hosts a
 ### **1️⃣ DynamoDB**
 - Table Name: **employeeData**
 - Primary Key: **employeeid**
+![table](SS/dynamodb.png)
 
 ### **2️⃣ IAM Role**
 - Trusted Entity: **Lambda**
 - Permissions: **DynamoDB**
 - Attached to Lambda functions to allow secure database access.
+![role](SS/role.png)
 
 ### **3️⃣ Lambda Functions**
 - **insertEmployeeData**
 - **getEmployees**
 
 These functions handle adding new employee data and retrieving existing employee records.
+![fun](SS/function.png)
 
 ### **4️⃣ API Gateway**
 - Methods: **GET**, **POST**
 - CORS Enabled  
 - Integrates directly with Lambda  
 - Acts as the **Front Door** for accessing backend services
+![API](SS/API.png)
+![API2](SS/stage.png)
 
 ### **5️⃣ S3 Public Frontend**
 - Hosts the static frontend application  
 - S3 bucket is made public  
-- Static website hosting enabled  
+- Static website hosting enabled 
+![bucket](SS/s3.png) 
+![static-hosting](SS/static-hosting.png)
+![run1](SS/run1.png)
+![run2](SS/run2.png)
+![run3](SS/run3.png)
+
+instantly data is updated in dynamoDB
+![dyna2](SS/empData.png)
 
 ---
 
