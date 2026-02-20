@@ -8,25 +8,25 @@ It performs simple employee data operations through REST API methods and hosts a
 
 ## **Architecture Flow**
 
-### **1️⃣ DynamoDB**
+### **1️ DynamoDB**
 - Table Name: **employeeData**
 - Primary Key: **employeeid**
 ![table](SS/dynamodb.png)
 
-### **2️⃣ IAM Role**
+### **2️ IAM Role**
 - Trusted Entity: **Lambda**
 - Permissions: **DynamoDB**
 - Attached to Lambda functions to allow secure database access.
 ![role](SS/role.png)
 
-### **3️⃣ Lambda Functions**
+### **3️ Lambda Functions**
 - **insertEmployeeData**
 - **getEmployees**
 
 These functions handle adding new employee data and retrieving existing employee records.
 ![fun](SS/function.png)
 
-### **4️⃣ API Gateway**
+### **4️ API Gateway**
 - Methods: **GET**, **POST**
 - CORS Enabled  
 - Integrates directly with Lambda  
@@ -34,7 +34,7 @@ These functions handle adding new employee data and retrieving existing employee
 ![API](SS/API.png)
 ![API2](SS/stage.png)
 
-### **5️⃣ S3 Public Frontend**
+### **5️ S3 Public Frontend**
 - Hosts the static frontend application  
 - S3 bucket is made public  
 - Static website hosting enabled 
@@ -49,7 +49,7 @@ instantly data is updated in dynamoDB
 
 ---
 
-## 🌐 **How REST API Works**
+##  **How REST API Works**
 
 RESTful API allows two computer systems to securely exchange information over the internet.  
 Most business applications use APIs to communicate with internal and third-party applications.
@@ -68,7 +68,7 @@ Client → API Gateway → Lambda → DynamoDB
 
 ---
 
-## 📁 **Project Components**
+##  **Project Components**
 - **Frontend:** index.html, script.js (hosted in S3)  
 - **Backend:** Lambda Functions  
 - **API Layer:** API Gateway  
@@ -77,7 +77,7 @@ Client → API Gateway → Lambda → DynamoDB
 
 ---
 
-## 🚀 **End-to-End Flow**
+##  **End-to-End Flow**
 1. User accesses frontend hosted in **S3**  
 2. Frontend sends GET/POST requests  
 3. API Gateway receives request  
@@ -87,7 +87,7 @@ Client → API Gateway → Lambda → DynamoDB
 
 ---
 
-## ✔️ **Key Features**
+##  **Key Features**
 - Fully Serverless  
 - No servers to maintain  
 - Scalable and cost-efficient  
